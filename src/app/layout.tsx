@@ -7,7 +7,8 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "ProExcelAI - Automatisation Intelligente Excel",
-  description: "SaaS professionnel pour l'automatisation intelligente d'Excel et des fichiers bureautiques grâce à l'IA",
+  description:
+    "SaaS professionnel pour l'automatisation intelligente d'Excel et des fichiers bureautiques grâce à l'IA",
 };
 
 export default function RootLayout({
